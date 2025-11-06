@@ -1,0 +1,16 @@
+.tabla-investigacion {
+            border-collapse: collapse;
+            width: 60%;
+            margin: 20px 0;
+        }
+
+        .tabla-investigacion th,
+        .tabla-investigacion td {
+            border: 1px solid #000;
+            padding: 8px;
+            text-align: left;
+        }
+
+        .tabla-investigacion th {
+            background-color: #f2f2f2;
+        }
